@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>圣诞星河 · Memory Galaxy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 90%,#423047,#10172e 47%,#050811);color:#ffe6bd;font:16px/1.8 Georgia,serif;text-align:center;height:100dvh;overflow:hidden}
+#root:before{content:"";position:fixed;inset:0;background-image:radial-gradient(#ffdf9a 1px,transparent 1px),radial-gradient(#fff9 .7px,transparent 1px);background-size:139px 113px,79px 93px;animation:snow 22s linear infinite}@keyframes snow{to{background-position:139px 226px,0 279px}}
+.scene-host{position:fixed;inset:0;touch-action:none}
+section,form{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(430px,94vw);max-height:78dvh;overflow:auto;background:#0a1021ec;border:1px solid #edcc884a;padding:32px 16px;border-radius:20px;box-shadow:0 20px 90px #0007;overflow-wrap:anywhere}
+small{letter-spacing:3px;color:#e6be81}h1{font-weight:400;letter-spacing:4px}p{white-space:pre-wrap;color:#f9efdf}input,button{border:1px solid #f3cc834d;border-radius:24px;padding:11px 15px;background:#111426df;color:#ffe1b3;font-size:14px;cursor:pointer}input{display:block;margin:20px auto;text-align:center;max-width:100%}form button,section button:first-of-type{color:#372311;background:linear-gradient(100deg,#ffebc3,#d3a05a)}output{display:block}header,footer{position:fixed;left:0;width:100%;font-size:13px;overflow-wrap:anywhere}header{top:12px}footer{bottom:10px}footer div{margin-top:5px}img{display:block;max-width:100%;max-height:38dvh;margin:auto}video{position:fixed;right:8px;top:70px;width:min(22vw,160px);transform:scaleX(-1);pointer-events:none}h2{margin:5px}
+
+form:before{content:"✦";font-size:46px;color:#ffdc93;display:block;animation:pulse 2.8s ease-in-out infinite}
+.greeting{background:linear-gradient(155deg,#172839f7,#0a1421fa);border:1px solid #dab67191;animation:arrive .85s ease-out both}
+.greeting p{font-size:16px;line-height:2;margin:16px auto;max-width:21em}
+.greeting h1{margin:6px auto;color:#ffe5ae}
+.greeting button{animation:reveal .7s .9s both}
+.greeting p{animation:reveal .7s .45s both}
+.star{font-size:42px;color:#ffde93;line-height:1.2;animation:rise 1.1s both;text-shadow:0 0 24px #ffaf4b}
+.intro .scene-host{opacity:.58}
+.lit .scene-host{animation:shine 1.65s both}
+.lit header,.lit footer{animation:reveal .7s .65s both}
+@keyframes arrive{from{opacity:0;transform:translate(-50%,-40%) scale(.87)}}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}}
+@keyframes pulse{50%{text-shadow:0 0 26px #ffc455;transform:scale(1.16)}}
+@keyframes rise{from{transform:scale(.2) rotate(-135deg)}70%{transform:scale(1.2)}}
+@keyframes shine{from{opacity:.58;transform:scale(.89)}45%{filter:brightness(1.55)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){* ,#root:before{animation:none!important}}
+footer button:nth-of-type(3){display:none!important}</style><div id="root"><form><small>✦　MEMORY GALAXY　✦</small><h1>圣诞星河</h1><p>输入密码，打开这张圣诞贺卡。</p><input required type="password" placeholder="输入分享密码"><button disabled>打开贺卡</button><output></output></form></div><script src="./index.js"></script></html>
