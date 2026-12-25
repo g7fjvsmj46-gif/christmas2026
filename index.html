@@ -22,4 +22,15 @@ form:before{content:"✦";font-size:46px;color:#ffdc93;display:block;animation:p
 @keyframes rise{from{transform:scale(.2) rotate(-135deg)}70%{transform:scale(1.2)}}
 @keyframes shine{from{opacity:.58;transform:scale(.89)}45%{filter:brightness(1.55)}to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){* ,#root:before{animation:none!important}}
-footer button:nth-of-type(3){display:none!important}</style><div id="root"><form><small>✦　MEMORY GALAXY　✦</small><h1>圣诞星河</h1><p>输入密码，打开这张圣诞贺卡。</p><input required type="password" placeholder="输入分享密码"><button disabled>打开贺卡</button><output></output></form></div><script src="./index.js"></script></html>
+
+section.large{width:min(92vw,920px);padding:10px}
+section.large img{max-height:58dvh}section.large h2{font-size:16px}section.large p{display:none}
+section img{cursor:zoom-in}
+footer{z-index:4;pointer-events:none}footer button,details{pointer-events:auto}
+details{position:fixed;left:12px;top:65px;background:#101727eb;padding:6px 10px;border-radius:12px;text-align:left;max-width:84vw}
+summary{cursor:pointer}video{border-radius:12px}
+.heart{position:fixed;inset:0;pointer-events:none;z-index:6}
+.heart i{position:absolute;top:48%;left:49%;font:4vmin serif;color:#ffda86;text-shadow:0 0 12px #ff9f38;opacity:0;animation:bloom 2.7s both}
+@keyframes bloom{0%{opacity:0;transform:scale(.1)}40%,72%{opacity:1;transform:translate(var(--x),var(--y))}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(2.2)}}
+@media(max-height:750px){.lit section{max-height:64dvh}}
+</style><div id="root"><form><small>✦　MEMORY GALAXY　✦</small><h1>圣诞星河</h1><p>输入密码，打开这张圣诞贺卡。</p><input required type="password" placeholder="输入分享密码"><button disabled>打开贺卡</button><output></output></form></div><script src="./index.js?v=11"></script></html>
